@@ -3,10 +3,10 @@
  * [Roadmap](wiki/Roadmap)
 * **User Documentation**
  * [Getting started](wiki/Getting-Started)
- * [Config File Reference](Configuration-Reference)
- * [Commandline Reference](CommandlineReference)
- * [API Documentation](ApiDocumentation)
+ * [Config File Reference](wiki/Configuration-Reference)
+ * [Commandline Reference](wiki/Commandline-Reference)
+ * [API Documentation](wiki/Api-Documentation)
 * **Developer Documentation**
-  * [Extending CoilMQ](Extending)
-  * [Build API Documentation](BuildEpydoc)
-  * [Release Packaging](ReleasePackaging)
+  * [Extending CoilMQ](wiki/Extending)
+  * [Build API Documentation](wiki/Build-Epydoc)
+  * [Release Packaging](wiki/Release-Packaging)
