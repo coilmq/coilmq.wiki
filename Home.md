@@ -1,8 +1,8 @@
 * **Introduction**
- * [About]
- * [Roadmap]
+ * [About](wiki/About)
+ * [Roadmap](wiki/Roadmap)
 * **User Documentation**
- * [Getting started](Getting Started)
+ * [Getting started](wiki/Getting-Started)
  * [Config File Reference](Configuration-Reference)
  * [Commandline Reference](CommandlineReference)
  * [API Documentation](ApiDocumentation)
