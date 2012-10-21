@@ -26,6 +26,6 @@ Note that when options are specified on the commandline and in a config file, th
 
 **Notes about running as daemon**
 
-We are using the [http://pypi.python.org/pypi/python-daemon/ python-daemon] package to handle the daemonization.  This has a few behaviors (more related to general unix daemons) that you should probably be aware of:
+We are using the [python-daemon](http://pypi.python.org/pypi/python-daemon/) package to handle the daemonization.  This has a few behaviors (more related to general unix daemons) that you should probably be aware of:
 * You will have to run as root if you want to use non-high ports (on unix).
 * The forking will close stderr and stdout.  This can make errors in logging configuration very hard to diagnose (because you have no logging).  Specifically note that if you are not running as `root` you need to be aware that the working directory is set to / by default; this means, for example, that if you are trying to log to `./coilmq.log` you will likely get a daemon that immediately (and quietly) terminates.  **Use syslog.**
