@@ -1,6 +1,3 @@
-#summary A guide to getting up and running with CoilMQ.
-#sidebar ProjectNavigation
-
 Install
 =======
 
