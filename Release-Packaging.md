@@ -2,7 +2,9 @@ _This is more of a "note-to-self" document, but heck it might be or become gener
 
 Steps for release:
 1. Ensure that setup.py references the version that you are releasing.
+
 2. Make sure that the docs/news.txt is updated for your new version.
+
 3. Tag the release.  For example, for tagging version _0.1_:
 ```
 shell$ hg tag v0.1
