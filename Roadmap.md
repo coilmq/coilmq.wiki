@@ -50,6 +50,7 @@ Target date: _sometime later_
 - [x] Add Python 3.1 support.  This may be simpler than originally thought, since headers and frame bodies should be bytes.
 - [ ] WebSocket transport
 - [ ] 1.1, 1.2 versions support
+- [ ] PyPy support
 
 1.1 Release
 ===========
