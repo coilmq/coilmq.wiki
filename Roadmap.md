@@ -47,15 +47,15 @@ _Other releases may fall in the interim._
 1.0 Release
 ===========
 Target date: _sometime later_
- * Add Python 3.1 support.  This may be simpler than originally thought, since headers and frame bodies should be bytes.
- * Observer "hooks" to support monitoring and statistics collecting.
- * Durable topics (?)
- * More scheduler implementations (or at least good docs on how to create them?)
- * 1.1, 1.2 versions support
+- [x] Add Python 3.1 support.  This may be simpler than originally thought, since headers and frame bodies should be bytes.
+- [ ] Observer "hooks" to support monitoring and statistics collecting.
+- [ ] Durable topics (?)
+- [ ] More scheduler implementations (or at least good docs on how to create them?)
+- [ ] 1.1, 1.2 versions support
 
 1.1 Release
 ===========
 
 Target date: N/A
- * Advanced configuration (via coilfile.py)
- * WebSocket transport
+- [ ] Advanced configuration (via coilfile.py)
+- [ ] WebSocket transport
