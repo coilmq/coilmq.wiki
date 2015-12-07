@@ -51,6 +51,7 @@ Target date: _sometime later_
  * Observer "hooks" to support monitoring and statistics collecting.
  * Durable topics (?)
  * More scheduler implementations (or at least good docs on how to create them?)
+ * 1.1, 1.2 versions support
 
 1.1 Release
 ===========
