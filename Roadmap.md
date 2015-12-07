@@ -51,3 +51,10 @@ Target date: _sometime later_
  * Observer "hooks" to support monitoring and statistics collecting.
  * Durable topics (?)
  * More scheduler implementations (or at least good docs on how to create them?)
+
+1.1 Release
+===========
+
+Target date: N/A
+ * Advanced configuration (via coilfile.py)
+ * WebSocket transport
