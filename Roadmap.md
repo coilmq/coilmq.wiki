@@ -60,3 +60,4 @@ Target date: N/A
 - [ ] Durable topics (?)
 - [ ] More scheduler implementations (or at least good docs on how to create them?)
 - [ ] Advanced configuration (via coilfile.py)
+- [ ] Debian package
