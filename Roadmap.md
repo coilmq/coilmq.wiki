@@ -48,11 +48,10 @@ _Other releases may fall in the interim._
 ===========
 Target date: _sometime later_
 - [x] Add Python 3.1 support.  This may be simpler than originally thought, since headers and frame bodies should be bytes.
-- [ ] WebSocket transport
 - [ ] 1.1, 1.2 versions support
-- [ ] PyPy support
+- [ ] Redis queue backend
 
-1.1 Release
+1.* Releases
 ===========
 
 Target date: N/A
@@ -61,4 +60,4 @@ Target date: N/A
 - [ ] More scheduler implementations (or at least good docs on how to create them?)
 - [ ] Advanced configuration (via coilfile.py)
 - [ ] Debian 
-- [ ] Redis queue backend
+- [ ] PyPy support
