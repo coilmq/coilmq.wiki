@@ -49,7 +49,7 @@ _Other releases may fall in the interim._
 Target date: _sometime later_
 - [x] Add Python 3.1 support.  This may be simpler than originally thought, since headers and frame bodies should be bytes.
 - [x] 1.1, 1.2 versions support
-- [ ] Redis queue backend
+- [x] Redis queue backend
 
 1.* Releases
 ===========
