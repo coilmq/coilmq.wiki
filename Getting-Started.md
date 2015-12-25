@@ -41,4 +41,4 @@ to start a basic STOMP server (using default values).  Type `coilmq -h` to see o
 Start Using
 ===========
 
-Grab a [STOMP client](StompClients) and start interacting with the server!
+Grab a [stomp.py](https://github.com/jasonrbriggs/stomp.py) and start interacting with the server!
