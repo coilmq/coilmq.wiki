@@ -11,7 +11,7 @@ CoilMQ is available on PyPI; as such, the simple way to get started is:
 Still Pretty Easy
 -----------------
 
-Alternatively, If you prefer, you can [download a release](http://code.google.com/p/coilmq/downloads/list) and build it manually.
+Alternatively, If you prefer, you can [download a release](https://pypi.python.org/pypi/CoilMQ) and build it manually.
 
     shell$ tar zxvf CoilMQ-0.1.tar.gz
     shell$ cd CoilMQ-0.1
