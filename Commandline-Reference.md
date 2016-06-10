@@ -2,24 +2,22 @@
 Usage: coilmq [options]
 
 Options:
-  -h, --help            show this help message and exit
-  -c FILE, --config=FILE
-                        Read configuration from FILE. (CLI options override
-                        config file.)
-  -b ADDR, --host=ADDR  Listen on specified address (default 127.0.0.1)
-  -p PORT, --port=PORT  Listen on specified port (default 61613)
-  -l FILE, --logfile=FILE
-                        Log to specified file (unless logging configured in
-                        config file).
-  --debug               Sets logging to debug (unless logging configured in
-                        config file).
-  -d, --daemon          Run server as a daemon (default False).
-  -u UID, --uid=UID     The user/UID to use for daemon process.
-  -g GID, --gid=GID     The group/GID to use for daemon process.
-  --pidfile=FILE        The PID file to use.
-  --umask=MASK          Umask (octal) to apply for daemonized process.
-  --rundir=DIR          The working directory to use for the daemonized
-                        process (default /).
+  -c, --config FILE   Read configuration from FILE. (CLI options override
+                      config file.)
+  -b, --host ADDR     Listen on specified address (default 127.0.0.1)
+  -p, --port PORT     Listen on specified port (default 61613)
+  -l, --logfile FILE  Log to specified file (unless logging configured in
+                      config file).
+  --debug TEXT        Sets logging to debug (unless logging configured in
+                      config file).
+  -d, --daemon TEXT   Run server as a daemon (default False).
+  -u, --uid UID       The user/UID to use for daemon process.
+  -g, --gid GID       The group/GID to use for daemon process.
+  --pidfile FILE      The PID file to use.
+  --umask MASK        Umask (octal) to apply for daemonized process.
+  --rundir DIR        The working directory to use for the daemonized process
+                      (default /).
+  --help              Show this message and exit.
 ```
 
 Note that when options are specified on the commandline and in a config file, the options on the commanline will typically override.  The one exception is logging; if you add `[logging]` info to your config file, that will take precedence over the `--logfile` and `--debug` parameters.
