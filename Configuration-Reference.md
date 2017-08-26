@@ -89,7 +89,7 @@ qstore.dbm.data_dir = ./data
 qstore.dbm.checkpoint_operations = 100
 
 ; ... or at least every 20 seconds
-qstore.dbm.checkpoint_operations = 20
+qstore.dbm.checkpoint_timeout = 20
 ```
 
 ## SQLAlchemy Store Options
